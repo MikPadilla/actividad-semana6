@@ -1,0 +1,20 @@
+Para probar la API:
+
+Configuracion de la peticion  
+- Método: POST
+- URL: http://localhost:3000/registro
+- encabezado: Content-Type: applicatiion/json
+- Body (Json enviado);
+{
+  "nombre": "Maria",
+  "mensaje": "Hola comunidad"
+} 
+
+Respuesta del servidor
+{
+  "estado": "Datos recibidos",
+  "nombre": "Maria",
+  "mensaje": "Hola comunidad"
+}
+
+El servidor recibió los datos correctamente gracias al middleware express.json(), que permite leer el cuerpo de la petición POST. Los datos se accedieron mediante req.body.nombre y req.body.mensaje, y fueron devultos al cliente en formato JSON como confirmación.
